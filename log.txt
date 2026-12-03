@@ -4407,3 +4407,12 @@ requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.binance.com',
 [2026-12-03 14:30:03] === Script started ===
 [2026-12-03 14:30:03] Fetched price: 51803.99
 [2026-12-03 14:30:03] Price written to CSV
+[2026-12-03 14:30:04] GIT ERR: warning: in the working copy of 'data/prices.csv', LF will be replaced by CRLF the next time Git touches it
+[2026-12-03 14:30:04] GIT OUT: [main cda1bb2] Auto update price 2026-12-03 14:30:04
+ 2 files changed, 10 insertions(+)
+[2026-12-03 14:30:08] GIT ERR: To https://github.com/SHdarwin/token-price-logger.git
+   9c31bc1..cda1bb2  main -> main
+[2026-12-03 14:30:08] === Script finished ===
+[2026-12-03 21:00:02] === Script started ===
+[2026-12-03 21:00:02] Fetched price: 51916.62
+[2026-12-03 21:00:02] Price written to CSV
